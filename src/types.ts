@@ -51,3 +51,26 @@ export type Training = {
   activity: string;
   customer: TrainingCustomer | null;
 };
+
+
+export type NewCustomer = {
+  firstname: string;
+  lastname: string;
+  streetaddress: string;
+  postcode: string;
+  city: string;
+  email: string;
+  phone: string;
+}; 
+//needed for POST and PUT methods 
+
+
+//for POST 
+export type NewTraining = {
+  date:string;
+  activity: string;
+  duration: number;
+  customer: string;
+}
+//customer is of type string because creating
+// a customer requires a URL link pointing to that customer
